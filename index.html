@@ -1,509 +1,426 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Balu Nijampatnam | Software Engineer & AI/ML</title>
-  <meta name="description" content="Portfolio of Balu Nijampatnam, Software Engineer specializing in Full-Stack Development, Backend APIs, and Machine Learning.">
+  <title>Balu Nijampatnam | Software Engineer, Systems and AI/ML</title>
+  <meta name="description" content="Portfolio of Balu Nijampatnam, CSE student at IIIT Jabalpur building C++ matching engines, full-stack systems and machine learning pipelines.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  
-  <!-- EmailJS SDK Initialization (Updated to v4 with your Public Key) -->
-  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-  <script type="text/javascript">
-    (function(){
-        emailjs.init("a7PA4PTwAfktazLXG");
-    })();
-  </script>
 </head>
 <body>
-  <nav class="navbar">
-    <div class="nav-brand">Balu Nijampatnam</div>
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#skills">Skills</a></li>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="nav" aria-label="Main">
+    <a href="#about" class="brand">Balu Nijampatnam</a>
+    <ul class="nav-links" id="nav-links">
       <li><a href="#projects">Projects</a></li>
-      <li><a href="#profiles">Coding Journey</a></li>
-      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#profiles">Coding journey</a></li>
+      <li><a href="#education">Education</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
-    <button id="theme-toggle" aria-label="Toggle Dark Mode">
-      <i class="fas fa-moon"></i>
-    </button>
+    <div class="nav-tools">
+      <button type="button" id="cmd-trigger" class="tool" aria-label="Search the site">Search <kbd>Ctrl K</kbd></button>
+      <button type="button" id="theme-toggle" class="tool">Light</button>
+      <button type="button" id="menu-btn" class="tool menu-btn" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    </div>
   </nav>
 
-  <main>
-    <header id="about" class="section hero">
-      <div class="hero-content">
-        <h1>Hi, I'm <span class="highlight">Balu Nijampatnam</span></h1>
-        <h2>Software Engineer | Full-Stack Development & AI/ML</h2>
-        <p>I am a pre-final-year Computer Science and Engineering student at IIIT Jabalpur. I am deeply interested in software engineering, full-stack development, and applied AI/ML. My experience spans building robust backend systems, APIs, and databases, alongside developing intelligent computer vision and machine learning pipelines. I am an avid problem solver with significant competitive programming achievements, and I am currently exploring advanced RAG and agentic AI to bridge the gap between scalable software architecture and intelligent systems.</p>
-        <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">View Projects</a>
-          <a href="./assets/Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Download Resume</a>
-          <a href="https://github.com/balu-0920" target="_blank" rel="noopener noreferrer" class="btn btn-icon" aria-label="GitHub">
-            <i class="fab fa-github"></i>
-          </a>
+  <main id="main">
+    <header id="about" class="hero wrap">
+      <div class="hero-copy">
+        <p class="who">Computer Science and Engineering, IIIT Jabalpur</p>
+        <h1>I build the engine, then everything around it.</h1>
+        <p class="lead">I'm Balu Nijampatnam, a software engineer working across full-stack development and applied AI/ML: a C++ order-matching engine, backend APIs and databases, and computer vision pipelines.</p>
+        <div class="actions">
+          <a href="#projects" class="btn solid">Play with my projects</a>
+          <a href="./assets/Resume.pdf" target="_blank" rel="noopener" class="btn">Download resume</a>
+          <a href="https://github.com/balu-0920" target="_blank" rel="noopener" class="btn">GitHub</a>
         </div>
       </div>
-      <div class="hero-image">
-        <img src="./assets/image.png" alt="Profile of Balu Nijampatnam" class="profile-img" onerror="this.src='./assets/placeholder.jpg'">
-      </div>
+      <div class="portrait"><span aria-hidden="true">BN</span><img src="./assets/image.png" alt="Balu Nijampatnam"></div>
     </header>
 
-    <section id="education" class="section">
-      <h2 class="section-title">Education</h2>
-      <div class="education-grid">
-        
-        <div class="education-card">
-          <div class="education-header">
-            <h3>Indian Institute of Information Technology Jabalpur</h3>
-            <span class="education-date">Aug 2024 – Present</span>
-          </div>
-          <p class="degree">Bachelor of Technology in Computer Science and Engineering</p>
-          <p class="score highlight-text"><strong>CPI: 9.0</strong></p>
-          <p class="location"><i class="fas fa-map-marker-alt"></i> Jabalpur, Madhya Pradesh, India</p>
-        </div>
-
-        <div class="education-card">
-          <div class="education-header">
-            <h3>Sri Chaitanya Junior College</h3>
-            <span class="education-date">2022 – 2024</span>
-          </div>
-          <p class="degree">Class XII (Higher Secondary Education)</p>
-          <p class="score highlight-text"><strong>Score: 982 / 1000 (~98.2%)</strong></p>
-          <p class="location"><i class="fas fa-map-marker-alt"></i> Vijayawada, Andhra Pradesh, India</p>
-        </div>
-
-        <div class="education-card">
-          <div class="education-header">
-            <h3>Sri Chaitanya School</h3>
-            <span class="education-date">2021 – 2022</span>
-          </div>
-          <p class="degree">Class X (Secondary Education)</p>
-          <p class="score highlight-text"><strong>Score: 577 / 600 (~96.17%)</strong></p>
-          <p class="location"><i class="fas fa-map-marker-alt"></i> Tenali, Andhra Pradesh, India</p>
-        </div>
-
-      </div>
+    <section class="figures wrap" aria-label="Highlights">
+      <div><b data-count="1000" data-suffix="+">1000+</b><span>algorithmic problems solved</span></div>
+      <div><b data-count="1895">1895</b><span>LeetCode contest rating</span></div>
+      <div><b data-count="9.0" data-decimals="1">9.0</b><span>CPI, B.Tech CSE</span></div>
+      <div><b class="word">Semi-finalist</b><span>Flipkart GRiD 8.0, software development</span></div>
     </section>
 
-    <section id="skills" class="section">
-      <h2 class="section-title">Technical Skills</h2>
-      <div class="skills-grid">
-        
-        <div class="skill-category">
-          <h3>Programming Languages</h3>
-          <div class="tags">
-            <span>C++</span><span>JavaScript</span><span>Python</span><span>C</span>
-          </div>
-        </div>
-        
-        <div class="skill-category">
-          <h3>Frontend Development</h3>
-          <div class="tags">
-            <span>React</span><span>HTML</span><span>CSS</span>
-          </div>
-        </div>
-        
-        <div class="skill-category">
-          <h3>Backend Development</h3>
-          <div class="tags">
-            <span>Node.js</span><span>Express.js</span><span>REST APIs</span>
-          </div>
-        </div>
-        
-        <div class="skill-category">
-          <h3>Databases</h3>
-          <div class="tags">
-            <span>MySQL</span><span>MongoDB</span>
-          </div>
-        </div>
-
-        <div class="skill-category">
-          <h3>Machine Learning</h3>
-          <div class="tags">
-            <span>Regression</span><span>Classification</span><span>Tree-Based & Ensemble Methods</span><span>Model Evaluation</span><span>Exploratory Data Analysis (EDA)</span><span>Unsupervised Learning</span><span>Anomaly Detection</span>
-          </div>
-        </div>
-
-        <div class="skill-category">
-          <h3>Libraries & Frameworks</h3>
-          <div class="tags">
-            <span>Scikit-learn</span><span>OpenCV</span><span>NumPy</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span>
-          </div>
-        </div>
-
-        <div class="skill-category">
-          <h3>Tools & Platforms</h3>
-          <div class="tags">
-            <span>Git</span><span>GitHub</span><span>VS Code</span><span>Postman</span><span>Vercel</span><span>Render</span>
-          </div>
-        </div>
-
-        <div class="skill-category">
-          <h3>Relevant Coursework</h3>
-          <div class="tags">
-            <span>Data Structures & Algorithms (DSA)</span><span>Operating Systems (OS)</span><span>Object-Oriented Programming (OOP)</span><span>Database Management Systems (DBMS)</span><span>Computer Networks</span>
-          </div>
-        </div>
-
-      </div>
+    <section class="about wrap" aria-label="About me">
+      <p>I am a pre-final-year Computer Science and Engineering student at IIIT Jabalpur, deeply interested in software engineering, full-stack development and applied AI/ML. I have built backend systems, APIs and databases alongside computer vision and machine learning pipelines. I am an avid competitive programmer, and I am currently exploring advanced RAG and agentic AI to bridge scalable software architecture and intelligent systems.</p>
     </section>
 
-    <section id="projects" class="section">
-      <h2 class="section-title">Projects</h2>
-      <div class="project-grid">
-        
-        <article class="project-card">
-          <img src="./assets/crowd.png" alt="Crowd Management System Dashboard" loading="lazy" onerror="this.src='./assets/placeholder.jpg'" class="project-img">
-          <div class="project-content">
-            <div class="project-header">
-              <h3>Real-Time Crowd Management System</h3>
-              <span class="status-badge completed">Completed</span>
-            </div>
-            <p>Built a real-time crowd monitoring pipeline using YOLOv8 and OpenCV, incorporating frame skipping for computational efficiency, centroid-based tracking, and dynamic grid-based crowd-density estimation.</p>
-            <div class="tags"><span>Python</span><span>OpenCV</span><span>Node.js</span><span>Express.js</span><span>Scikit-learn</span><span>MongoDB</span><span>React</span></div>
-            <div class="project-links">
-              <button class="btn btn-small" onclick="openModal('modal-crowd')">View Case Study</button>
-              <a href="https://github.com/balu-0920/real-time-crowd-analytics-system" target="_blank" class="btn btn-icon" aria-label="GitHub Repository"><i class="fab fa-github"></i></a>
-              <a href="https://crowd-dashboard.onrender.com/" target="_blank" class="btn btn-icon" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <img src="./assets/trading.jpg" alt="TradeX Simulator" loading="lazy" onerror="this.src='./assets/placeholder.jpg'" class="project-img">
-          <div class="project-content">
-            <div class="project-header">
-              <h3>TradeX – Online Trading Simulator</h3>
-              <span class="status-badge completed">Completed</span>
-            </div>
-            <p>Developed a full-stack stock exchange simulator with user authentication, portfolio management, and REST API-based order placement with a robust C++ price-time priority matching engine.</p>
-            <div class="tags"><span>C++</span><span>Node.js</span><span>Express.js</span><span>JavaScript</span><span>MongoDB</span><span>HTML</span><span>CSS</span></div>
-            <div class="project-links">
-              <button class="btn btn-small" onclick="openModal('modal-tradex')">View Case Study</button>
-              <a href="https://github.com/balu-0920/order-matching-engine" target="_blank" class="btn btn-icon" aria-label="GitHub Repository"><i class="fab fa-github"></i></a>
-              <a href="https://order-matching-engine-oqaa.onrender.com/" target="_blank" class="btn btn-icon" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <img src="./assets/weathernow.jpg" alt="WeatherNow Application" loading="lazy" onerror="this.src='./assets/placeholder.jpg'" class="project-img">
-          <div class="project-content">
-            <div class="project-header">
-              <h3>WeatherNow — Weather Application</h3>
-              <span class="status-badge completed">Completed</span>
-            </div>
-            <p>Developed a responsive weather application that retrieves real-time weather information for searched cities and the user's current location using the OpenWeather API and browser geolocation.</p>
-            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>OpenWeather API</span></div>
-            <div class="project-links">
-              <button class="btn btn-small" onclick="openModal('modal-weathernow')">View Case Study</button>
-              <a href="https://github.com/balu-0920/WeatherNow" target="_blank" class="btn btn-icon" aria-label="GitHub Repository"><i class="fab fa-github"></i></a>
-              <a href="https://weather-now-three-dusky.vercel.app/" target="_blank" class="btn btn-icon" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <img src="./assets/smart_agri.jpg" alt="Smart Agriculture Dashboard" loading="lazy" onerror="this.src='./assets/placeholder.jpg'" class="project-img">
-          <div class="project-content">
-            <div class="project-header">
-              <h3>Smart Agriculture Decision Support</h3>
-              <span class="status-badge completed">Completed</span>
-            </div>
-            <p>Developed a location-aware crop recommendation system using Random Forest. Incorporated yield, profitability, and risk analysis with SHAP-based explainability and a LangGraph-based agent.</p>
-            <div class="tags"><span>Python</span><span>Flask</span><span>Scikit-learn</span><span>SHAP</span><span>RAG</span><span>LangGraph</span></div>
-            <div class="project-links">
-              <button class="btn btn-small" onclick="openModal('modal-agri')">View Case Study</button>
-              <a href="https://github.com/balu-0920/Crop" target="_blank" class="btn btn-icon" aria-label="GitHub Repository"><i class="fab fa-github"></i></a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <img src="./assets/attendance.jpg" alt="Attendance Tracker" loading="lazy" onerror="this.src='./assets/placeholder.jpg'" class="project-img">
-          <div class="project-content">
-            <div class="project-header">
-              <h3>Attendance Tracking System</h3>
-              <span class="status-badge completed">Completed</span>
-            </div>
-            <p>Automated attendance management system designed to streamline record-keeping, improve accuracy, and export data efficiently.</p>
-            <div class="tags"><span>JavaScript</span><span>MongoDB</span><span>Node.js</span></div>
-            <div class="project-links">
-              <button class="btn btn-small" onclick="openModal('modal-attendance')">View Case Study</button>
-              <a href="https://github.com/balu-0920/Attendance-Tracking-System" target="_blank" class="btn btn-icon" aria-label="GitHub Repository"><i class="fab fa-github"></i></a>
-              <a href="https://attendance-tracking-system-4ppl.onrender.com/" target="_blank" class="btn btn-icon" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
-            </div>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <section id="profiles" class="section">
-      <h2 class="section-title">Coding Profiles</h2>
-      <div class="achievements-grid">
-        <a href="https://leetcode.com/u/balu_20/" target="_blank" class="achievement-card">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" alt="LeetCode" class="brand-logo leetcode-logo">
-          <h3>LeetCode</h3>
-          <p><strong>Username:</strong> balu_20</p>
-          <p><strong>Rating:</strong> 1846 (Max: 1846)</p>
-          <p>640+ Problems Solved</p>
-        </a>
-        <a href="https://www.codechef.com/users/balu_20" target="_blank" class="achievement-card">
-          <img src="https://cdn.codechef.com/images/cc-logo.svg" alt="CodeChef" class="brand-logo codechef-logo">
-          <h3>CodeChef</h3>
-          <p><strong>Username:</strong> balu_20</p>
-          <p><strong>DSA Rating:</strong> 1803 (Global Rank: 1011)</p>
-          <p><strong>Rating:</strong> 1518 (Max: 1523)</p>
-        </a>
-        <a href="https://codeforces.com/profile/Balu_09" target="_blank" class="achievement-card">
-          <img src="https://codeforces.org/s/0/favicon-32x32.png" alt="Codeforces" class="brand-logo codeforces-logo">
-          <h3>Codeforces</h3>
-          <p><strong>Username:</strong> Balu_09</p>
-          <p><strong>Rating:</strong> 1190 (Max: 1190)</p>
-        </a>
-      </div>
-    </section>
-
-    <section id="achievements" class="section">
-      <h2 class="section-title">Achievements</h2>
-      <div class="education-grid">
-        <div class="education-card">
-          <h3 class="highlight-text"><i class="fas fa-trophy"></i> Flipkart GRiD 8.0</h3>
-          <p><strong>Semi-Finalist</strong></p>
-          <p>Software Development Track</p>
-        </div>
-        <div class="education-card">
-          <h3 class="highlight-text"><i class="fas fa-laptop-code"></i> 1000+ Algorithmic Problems</h3>
-          <p>Solved more than 1,000 algorithmic problems across LeetCode, Codeforces, and CodeChef.</p>
-        </div>
-        <div class="education-card">
-          <h3 class="highlight-text"><i class="fas fa-medal"></i> LeetCode Weekly Contest 514</h3>
-          <p><strong>Global Rank:</strong> 2806 out of 48,162 participants</p>
-        </div>
-        <div class="education-card">
-          <h3 class="highlight-text"><i class="fas fa-star"></i> CodeChef Starters 249</h3>
-          <p><strong>Rank:</strong> 333</p>
+    <section id="projects" class="wrap block">
+      <div class="head">
+        <h2>Projects</h2>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="chip" data-filter="ai" aria-pressed="false">AI and vision</button>
+          <button type="button" class="chip" data-filter="systems" aria-pressed="false">Systems and C++</button>
+          <button type="button" class="chip" data-filter="fullstack" aria-pressed="false">Full-stack</button>
         </div>
       </div>
+      <p id="filter-status" class="note" role="status"></p>
+      <div class="tabs" role="tablist" aria-label="Projects">
+        <button type="button" role="tab" id="tab-tradex" aria-controls="panel-tradex" aria-selected="true" data-category="systems fullstack"><strong>TradeX</strong><span>C++ matching engine</span></button>
+        <button type="button" role="tab" id="tab-crowd" aria-controls="panel-crowd" aria-selected="false" data-category="ai fullstack"><strong>Crowd management</strong><span>YOLOv8 and OpenCV</span></button>
+        <button type="button" role="tab" id="tab-agri" aria-controls="panel-agri" aria-selected="false" data-category="ai"><strong>Smart agriculture</strong><span>ML and LangGraph</span></button>
+        <button type="button" role="tab" id="tab-attendance" aria-controls="panel-attendance" aria-selected="false" data-category="fullstack"><strong>Attendance</strong><span>75% planner</span></button>
+        <button type="button" role="tab" id="tab-weather" aria-controls="panel-weather" aria-selected="false" data-category="fullstack"><strong>WeatherNow</strong><span>Live weather</span></button>
+      </div>
+      <article class="project" role="tabpanel" id="panel-tradex" aria-labelledby="tab-tradex">
+        <div class="p-info">
+          <div>
+            <h3>TradeX, an online trading simulator</h3>
+            <p>A stock exchange simulator with a C++ price-time priority matching engine, market, limit and stop orders, pre-trade risk checks, portfolios and live updates over Socket.IO.</p>
+            <ul class="tags"><li>C++</li><li>Node.js</li><li>Express.js</li><li>REST APIs</li><li>JavaScript</li><li>MongoDB</li><li>Socket.IO</li><li>HTML</li><li>CSS</li></ul>
+            <div class="actions">
+              <button type="button" class="btn solid" data-open="modal-tradex">Read case study</button>
+              <a class="btn" href="https://order-matching-engine-oqaa.onrender.com/" target="_blank" rel="noopener">Open live app</a>
+              <a class="btn" href="https://github.com/balu-0920/order-matching-engine" target="_blank" rel="noopener">View code</a>
+            </div>
+          </div>
+          <img class="shot" src="./assets/trading.jpg" alt="TradeX dashboard" loading="lazy">
+        </div>
+        <div class="stage two">
+          <div class="card">
+            <div class="card-head"><h4>Live order book</h4><button type="button" id="ex-flow" class="chip" aria-pressed="true">Pause market</button></div>
+            <div class="book">
+              <div class="book-cols"><span>Price</span><span>Quantity</span><span>Orders</span></div>
+              <ol id="asks" class="side asks" aria-label="Sell orders"></ol>
+              <div class="spread" id="spread"></div>
+              <ol id="bids" class="side bids" aria-label="Buy orders"></ol>
+            </div>
+            <form class="ticket" id="ticket">
+              <label>Price<input type="number" id="t-price" value="102" min="50" max="150" step="1" required></label>
+              <label>Quantity<input type="number" id="t-qty" value="30" min="1" max="500" step="1" required></label>
+              <button type="submit" class="btn buy" value="BUY">Buy</button>
+              <button type="submit" class="btn sell" value="SELL">Sell</button>
+            </form>
+            <label class="check"><input type="checkbox" id="t-market"> Market order: take the best prices now and cancel the rest</label>
+            <p class="log" id="ex-log" role="status">Place an order. Best price fills first; ties go to the earliest order.</p>
+          </div>
+          <div class="column">
+            <div class="card"><h4>Recent trades</h4><ul id="tape" class="feed"></ul></div>
+            <div class="card"><h4>Inside the C++ engine</h4>
+<pre class="code" aria-label="Order book data structure in C++"><code><i>// one book per company</i>
+struct SymbolBook {
+  <i>// BUY side, highest price first</i>
+  std::map&lt;double, Level,
+           std::greater&lt;double&gt;&gt; bids;
+  <i>// SELL side, lowest price first</i>
+  std::map&lt;double, Level&gt; asks;
+};
+<i>// Level = std::deque&lt;Order&gt;, FIFO</i></code></pre>
+              <p class="note">This demo recreates the same price-time priority rules in your browser.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="project" role="tabpanel" id="panel-crowd" aria-labelledby="tab-crowd" hidden>
+        <div class="p-info">
+          <div>
+            <h3>Real-time crowd management</h3>
+            <p>YOLOv8 and OpenCV detect and track people, estimate density on an adaptive grid, and stream results to a React dashboard with SMS alerts and next-day forecasts.</p>
+            <ul class="tags"><li>Python</li><li>OpenCV</li><li>NumPy</li><li>Scikit-learn</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li><li>React</li><li>Socket.IO</li></ul>
+            <div class="actions">
+              <button type="button" class="btn solid" data-open="modal-crowd">Read case study</button>
+              <a class="btn" href="https://crowd-dashboard.onrender.com/" target="_blank" rel="noopener">Open live app</a>
+              <a class="btn" href="https://github.com/balu-0920/real-time-crowd-analytics-system" target="_blank" rel="noopener">View code</a>
+            </div>
+          </div>
+          <img class="shot" src="./assets/crowd.png" alt="Crowd management dashboard" loading="lazy">
+        </div>
+        <div class="stage two">
+          <div class="card">
+            <div class="card-head"><h4>Camera view as a density grid</h4><output id="crowd-level" class="badge"></output></div>
+            <p class="note">Tap a cell to add people. The busiest cell sets the level.</p>
+            <div id="crowd" class="crowd" role="group" aria-label="Crowd density grid"></div>
+            <div class="buttons">
+              <button type="button" class="chip" id="crowd-walk" aria-pressed="false">Let people move</button>
+              <button type="button" class="chip" id="crowd-surge">Create a surge</button>
+              <button type="button" class="chip" id="crowd-clear">Clear</button>
+            </div>
+          </div>
+          <div class="column">
+            <div class="card"><h4>People on camera</h4><p class="big" id="crowd-total"></p>
+              <svg id="crowd-chart" viewBox="0 0 300 90" preserveAspectRatio="none" role="img" aria-label="People count over the last minute"><polyline fill="none" stroke="var(--accent)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+              <p class="note">Last 60 seconds</p>
+            </div>
+            <div class="card"><h4>Alerts</h4><p class="note">High density held for 5 seconds triggers an SMS alert. Nothing is sent from this demo.</p><ul id="alerts" class="feed"><li>No alerts yet.</li></ul></div>
+          </div>
+        </div>
+      </article>
+      <article class="project" role="tabpanel" id="panel-agri" aria-labelledby="tab-agri" hidden>
+        <div class="p-info">
+          <div>
+            <h3>Smart agriculture decision support</h3>
+            <p>A location-aware crop recommender using Random Forest across 22 crops, with weather and regional context, SHAP explanations, document retrieval and a LangGraph agent.</p>
+            <ul class="tags"><li>Python</li><li>Flask</li><li>Scikit-learn</li><li>Pandas</li><li>NumPy</li><li>SHAP</li><li>RAG</li><li>LangGraph</li><li>Classification</li><li>Tree-Based &amp; Ensemble Methods</li><li>Model Evaluation</li></ul>
+            <div class="actions">
+              <button type="button" class="btn solid" data-open="modal-agri">Read case study</button>
+              
+              <a class="btn" href="https://github.com/balu-0920/Crop" target="_blank" rel="noopener">View code</a>
+            </div>
+          </div>
+          <img class="shot" src="./assets/smart_agri.jpg" alt="Smart agriculture dashboard" loading="lazy">
+        </div>
+        <div class="stage two even">
+          <div class="card">
+            <h4>Describe your field</h4>
+            <div class="buttons" id="presets"></div>
+            <label class="range"><span>Nitrogen (kg/ha)<b></b></span><input type="range" class="soil" min="20" max="600" step="1" value="351"></label><label class="range"><span>Phosphorus<b></b></span><input type="range" class="soil" min="5" max="145" step="1" value="48"></label><label class="range"><span>Potassium (kg/ha)<b></b></span><input type="range" class="soil" min="20" max="550" step="1" value="112"></label><label class="range"><span>Temperature (°C)<b></b></span><input type="range" class="soil" min="8" max="44" step="0.5" value="23.5"></label><label class="range"><span>Humidity (%)<b></b></span><input type="range" class="soil" min="14" max="100" step="1" value="82"></label><label class="range"><span>Soil pH<b></b></span><input type="range" class="soil" min="3.5" max="10" step="0.1" value="6.4"></label><label class="range"><span>Rainfall (mm)<b></b></span><input type="range" class="soil" min="20" max="300" step="1" value="236"></label>
+          </div>
+          <div class="column">
+            <div class="card"><h4>Closest crops, by relative match</h4><ol id="crop-results" class="bars" aria-live="polite"></ol></div>
+            <div class="card"><h4>What fits and what doesn't</h4><ul id="crop-why" class="why"></ul>
+              <p class="note">A simplified browser estimate from per-crop averages of the project's dataset. The real app uses a Random Forest with SHAP explanations.</p></div>
+          </div>
+        </div>
+      </article>
+      <article class="project" role="tabpanel" id="panel-attendance" aria-labelledby="tab-attendance" hidden>
+        <div class="p-info">
+          <div>
+            <h3>Attendance tracking system</h3>
+            <p>Tracks attendance by subject and tells you how many classes you can skip, or must attend, to stay at 75%. Includes history, undo, and import and export.</p>
+            <ul class="tags"><li>JavaScript</li><li>HTML</li><li>CSS</li><li>localStorage</li></ul>
+            <div class="actions">
+              <button type="button" class="btn solid" data-open="modal-attendance">Read case study</button>
+              <a class="btn" href="https://attendance-tracking-system-4ppl.onrender.com/" target="_blank" rel="noopener">Open live app</a>
+              <a class="btn" href="https://github.com/balu-0920/Attendance-Tracking-System" target="_blank" rel="noopener">View code</a>
+            </div>
+          </div>
+          <img class="shot" src="./assets/attendance.jpg" alt="Attendance tracker" loading="lazy">
+        </div>
+        <div class="stage">
+          <div class="card">
+            <div class="card-head"><h4>Your semester, kept above 75%</h4><div class="buttons"><button type="button" class="chip" id="att-undo">Undo last</button><button type="button" class="chip" id="att-reset">Reset</button></div></div>
+            <p class="big" id="att-overall" role="status"></p>
+            <div id="att-subjects" class="subjects"></div>
+          </div>
+        </div>
+      </article>
+      <article class="project" role="tabpanel" id="panel-weather" aria-labelledby="tab-weather" hidden>
+        <div class="p-info">
+          <div>
+            <h3>WeatherNow</h3>
+            <p>A responsive weather app showing live conditions for any searched city or your current location, using the OpenWeather API and browser geolocation.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>OpenWeather API</li></ul>
+            <div class="actions">
+              <button type="button" class="btn solid" data-open="modal-weathernow">Read case study</button>
+              <a class="btn" href="https://weather-now-three-dusky.vercel.app/" target="_blank" rel="noopener">Open live app</a>
+              <a class="btn" href="https://github.com/balu-0920/WeatherNow" target="_blank" rel="noopener">View code</a>
+            </div>
+          </div>
+          <img class="shot" src="./assets/weathernow.jpg" alt="WeatherNow application" loading="lazy">
+        </div>
+        <div class="stage">
+          <div class="card sky" id="sky">
+            <form id="w-form" class="search"><input type="text" id="w-city" placeholder="Search a city" aria-label="City name" required><button type="submit" class="btn solid">Show weather</button><button type="button" class="chip" id="w-unit">Show °F</button></form>
+            <div class="buttons" id="w-recent"></div>
+            <div class="w-now" aria-live="polite">
+              <div><p id="w-place" class="w-place">Search a city to see live weather.</p><p id="w-temp" class="w-temp"></p><p id="w-desc"></p></div>
+              <dl id="w-stats"></dl>
+            </div>
+            <p class="note">Live data from <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> for this preview. The full app uses OpenWeather.</p>
+          </div>
+        </div>
+      </article>
     </section>
 
-    <section id="contact" class="section">
-      <h2 class="section-title">Get In Touch</h2>
-      <form id="contact-form" class="contact-form" novalidate>
-        <div class="form-group">
-          <label for="name">Name</label>
-          <input type="text" id="name" name="name" placeholder="Enter your name" required>
+    <section id="skills" class="wrap block">
+      <div class="head"><h2>Skills</h2><p class="note">Select a skill to open a project that uses it.</p></div>
+      <dl class="skills">
+        <div><dt>Languages</dt><dd><button>C++</button><button>JavaScript</button><button>Python</button><button>C</button></dd></div>
+        <div><dt>Frontend</dt><dd><button>React</button><button>HTML</button><button>CSS</button></dd></div>
+        <div><dt>Backend</dt><dd><button>Node.js</button><button>Express.js</button><button>REST APIs</button></dd></div>
+        <div><dt>Databases</dt><dd><button>MySQL</button><button>MongoDB</button></dd></div>
+        <div><dt>Machine learning</dt><dd><button>Regression</button><button>Classification</button><button>Tree-Based &amp; Ensemble Methods</button><button>Model Evaluation</button><button>Exploratory Data Analysis (EDA)</button><button>Unsupervised Learning</button><button>Anomaly Detection</button></dd></div>
+        <div><dt>Libraries</dt><dd><button>Scikit-learn</button><button>OpenCV</button><button>NumPy</button><button>Pandas</button><button>Matplotlib</button><button>Seaborn</button></dd></div>
+        <div><dt>Tools</dt><dd><button>Git</button><button>GitHub</button><button>VS Code</button><button>Postman</button><button>Vercel</button><button>Render</button></dd></div>
+        <div><dt>Coursework</dt><dd><span>Data Structures and Algorithms</span><span>Operating Systems</span><span>Object-Oriented Programming</span><span>Database Management Systems</span><span>Computer Networks</span></dd></div>
+      </dl>
+    </section>
+
+    <section id="profiles" class="wrap block">
+      <div class="head"><h2>Coding journey and achievements</h2></div>
+      <div class="profiles">
+        <article>
+          <h3>LeetCode</h3><div class="scores"><div><b>1895</b><strong class="rank">Knight</strong><span>contest rating</span></div><div><b>720+</b><span>problems solved</span></div></div><p>Username balu_20</p>
+          <a class="btn" href="https://leetcode.com/u/balu_20/" target="_blank" rel="noopener">View LeetCode profile</a>
+        </article>
+        <article>
+          <h3>CodeChef</h3><div class="scores"><div><b>1561</b><span>Contest rating (max 1566)</span></div><div><b>1803</b><span>DSA rating, global rank 1235</span></div></div><p>Username balu_20</p>
+          <a class="btn" href="https://www.codechef.com/users/balu_20" target="_blank" rel="noopener">View CodeChef profile</a>
+        </article>
+        <article>
+          <h3>Codeforces</h3><div class="scores"><div><b>1190</b><span>Rating (max 1190)</span></div></div><p>Username Balu_09</p>
+          <a class="btn" href="https://codeforces.com/profile/Balu_09" target="_blank" rel="noopener">View Codeforces profile</a>
+        </article>
+      </div>
+      <ul id="achievements" class="wins">
+        <li><strong>Flipkart GRiD 8.0</strong><span>Semi-finalist, software development track</span></li>
+        <li><strong>LeetCode Weekly Contest 514</strong><span>Global rank 2806 of 48,162, top 6%</span></li>
+        <li><strong>CodeChef Starters 249</strong><span>Rank 333</span></li>
+        <li><strong>1000+ problems</strong><span>Solved across LeetCode, Codeforces and CodeChef</span></li>
+      </ul>
+    </section>
+
+    <section id="education" class="wrap block">
+      <div class="head"><h2>Education</h2></div>
+      <ol class="timeline">
+        <li><time>Aug 2024 to present</time><div><h3>Indian Institute of Information Technology Jabalpur</h3><p>B.Tech in Computer Science and Engineering, Jabalpur, Madhya Pradesh</p></div><b>CPI 9.0</b></li>
+        <li><time>2022 to 2024</time><div><h3>Sri Chaitanya Junior College</h3><p>Class XII, Vijayawada, Andhra Pradesh</p></div><b>982 / 1000</b></li>
+        <li><time>2021 to 2022</time><div><h3>Sri Chaitanya School</h3><p>Class X, Tenali, Andhra Pradesh</p></div><b>577 / 600</b></li>
+      </ol>
+    </section>
+
+    <section id="contact" class="wrap block contact">
+      <div>
+        <h2>Let's talk</h2>
+        <p>Hiring for a software or AI/ML role? Send me a message and it will reach my inbox.</p>
+        <div class="actions">
+          <a class="btn" href="https://github.com/balu-0920" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="./assets/Resume.pdf" target="_blank" rel="noopener">Resume</a>
         </div>
-        <div class="form-group">
-          <label for="email">Email</label>
-          <input type="email" id="email" name="email" placeholder="Enter your email" required>
-        </div>
-        <div class="form-group">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
-        </div>
-        <button type="submit" class="btn btn-primary" id="submit-btn">Send Message</button>
-        <div id="form-status" class="form-status"></div>
+      </div>
+      <form id="contact-form" novalidate>
+        <label>Name<input type="text" name="name" autocomplete="name" required></label>
+        <label>Email<input type="email" name="email" autocomplete="email" required></label>
+        <label>Message<textarea name="message" rows="5" required></textarea></label>
+        <button type="submit" class="btn solid" id="send">Send message</button>
+        <p id="form-status" role="status"></p>
       </form>
     </section>
   </main>
 
-  <dialog id="modal-crowd" class="case-study-modal">
-    <div class="modal-content">
-      <button class="close-modal" onclick="closeModal('modal-crowd')">&times;</button>
-      <h2>Real-Time Crowd Management System</h2>
-      <p class="modal-subtitle">Computer vision analytics for spatial density estimation and crowd tracking.</p>
-      
-      <div class="modal-body">
-        <h3>Problem Statement</h3>
-        <p>Manual crowd monitoring in public spaces is inefficient and inconsistent. Security operators struggle to continuously gauge crowd density across multiple feeds, making it difficult to preemptively identify overcrowded areas and respond effectively.</p>
-        
-        <h3>Key Features</h3>
-        <ul class="modal-list">
-          <li><strong>Person Detection & Tracking:</strong> Utilizes pretrained YOLOv8 for accurate human detection paired with centroid-based tracking to maintain approximate object identities across frames.</li>
-          <li><strong>Grid-Based Density Estimation:</strong> Divides monitored scenes into spatial grids to estimate regional concentration dynamically.</li>
-          <li><strong>Dashboard Analytics:</strong> Presents live visual analytics, historical trends, and density metrics.</li>
-        </ul>
+  <footer class="wrap">Balu Nijampatnam, 2026</footer>
 
-        <h3>Technical Architecture</h3>
-        <p>Incoming video frames and submitted field images are processed through OpenCV. A core engineering decision was to implement <em>frame skipping</em>, selectively bypassing frames to drastically reduce computational workload and improve processing throughput on constrained hardware without sacrificing critical tracking fidelity. Raw detections are subsequently aggregated by a Node.js/Express backend (backed by MongoDB) into hourly and daily rollups.</p>
-
-        <h3>Engineering Challenges</h3>
-        <ul class="modal-list">
-          <li>Balancing the computational cost of continuous object detection with the need for high temporal resolution using adaptive frame skipping.</li>
-          <li>Addressing occlusion, variable lighting, and tracking failures inherent to simple centroid-based association in extremely dense crowds.</li>
-        </ul>
-
-        <h3>Limitations & Future Improvements</h3>
-        <p>Currently, the centroid-based tracking mechanism may drop or swap identities when individuals overlap heavily or briefly exit the frame. Future iterations will focus on integrating more robust multi-object tracking (e.g., DeepSORT) to handle heavy occlusion, implementing localized density alerts, and testing performance under edge-device resolution constraints.</p>
-      </div>
-      
-      <div class="modal-footer">
-        <a href="https://github.com/balu-0920/real-time-crowd-analytics-system" target="_blank" class="btn btn-primary">View GitHub Repo</a>
-        <a href="https://crowd-dashboard.onrender.com/" target="_blank" class="btn btn-secondary">Open Live Demo</a>
-        <button class="btn btn-secondary" onclick="closeModal('modal-crowd')">Back to Projects</button>
-      </div>
-    </div>
+  <dialog id="cmd" aria-label="Search the site">
+    <input type="text" id="cmd-input" placeholder="Search sections and case studies" aria-label="Search" autocomplete="off">
+    <ul id="cmd-list"></ul>
   </dialog>
 
-  <dialog id="modal-tradex" class="case-study-modal">
-    <div class="modal-content">
-      <button class="close-modal" onclick="closeModal('modal-tradex')">&times;</button>
-      <h2>TradeX — Online Trading Exchange Simulator</h2>
-      <p class="modal-subtitle">A full-stack algorithmic simulation of an order-matching trading environment.</p>
-      
-      <div class="modal-body">
-        <h3>Problem Statement</h3>
-        <p>Financial trading interfaces must reliably organize volatile buy and sell orders while strictly applying algorithmic rules for execution. This educational simulator explores the core concepts of exchange architecture by implementing a deterministic matching engine and reflecting order states in real-time.</p>
-        
-        <h3>Key Features</h3>
-        <ul class="modal-list">
-          <li><strong>Order Management:</strong> Users submit targeted buy/sell orders that traverse lifecycle states (pending, partially filled, filled).</li>
-          <li><strong>Matching Engine:</strong> Implements a strict price-time priority algorithm to pair buyers and sellers.</li>
-          <li><strong>Portfolio Accounting:</strong> Simulates holding balances and tracks executed transaction histories.</li>
-        </ul>
-
-        <h3>Technical Architecture</h3>
-        <p>The core of the system is a custom <strong>C++ matching engine</strong> built around Standard Template Library (STL) data structures for rapid order-book management. It executes partial and full fills based on price-time priority—better-priced orders execute first, and ties are broken by arrival time. The engine is cleanly decoupled from the frontend, communicating state changes to a Node.js/Express application which manages authentication, user portfolios, and the React dashboard visualization.</p>
-
-        <h3>Engineering Challenges</h3>
-        <ul class="modal-list">
-          <li>Maintaining exact order-matching sequences and state consistency during partial executions.</li>
-          <li>Separating the high-performance algorithmic execution logic from the user-facing dashboard components.</li>
-        </ul>
-
-        <h3>Limitations & Future Improvements</h3>
-        <p>TradeX is designed exclusively as an educational simulator and lacks production-grade financial security, concurrency guarantees, and persistent database clustering. Future improvements include expanding order types (e.g., market and stop-limit orders), automated edge-case benchmarking under high synthetic volume, and enhanced execution-history graphs.</p>
-      </div>
-
-      <div class="modal-footer">
-        <a href="https://github.com/balu-0920/order-matching-engine" target="_blank" class="btn btn-primary">View GitHub Repo</a>
-        <a href="https://order-matching-engine-oqaa.onrender.com/" target="_blank" class="btn btn-secondary">Open Live Demo</a>
-        <button class="btn btn-secondary" onclick="closeModal('modal-tradex')">Back to Projects</button>
-      </div>
-    </div>
-  </dialog>
-  
-  <dialog id="modal-weathernow" class="case-study-modal">
-    <div class="modal-content">
-      <button class="close-modal" onclick="closeModal('modal-weathernow')">&times;</button>
-      <h2>WeatherNow — Weather Forecast Application</h2>
-      <p class="modal-subtitle">Responsive, lightweight weather dashboard integrating third-party APIs and browser geolocation.</p>
-      
-      <div class="modal-body">
-        <h3>Problem Statement</h3>
-        <p>Users often require instantaneous weather retrieval for their current location or a specific city without navigating dense, ad-heavy commercial weather platforms. WeatherNow aims to provide a frictionless, immediate weather search experience.</p>
-        
-        <h3>Key Features</h3>
-        <ul class="modal-list">
-          <li><strong>Geolocation & Search:</strong> Retrieves weather by manually searching a city name or utilizing browser GPS coordinates.</li>
-          <li><strong>Detailed Conditions:</strong> Displays temperature, feels-like metrics, humidity, wind speed, pressure, visibility, daily high/lows, and sunrise/sunset times.</li>
-          <li><strong>Caching & UX:</strong> Supports on-the-fly Celsius/Fahrenheit toggling and persists up to five recent city searches using <code>localStorage</code>.</li>
-        </ul>
-
-        <h3>Technical Architecture & Security</h3>
-        <p>WeatherNow is constructed purely with HTML, CSS, and Vanilla JavaScript. It interfaces asynchronously with the OpenWeather API via standard <code>fetch()</code> requests. The DOM is updated dynamically to reflect loading states, dynamic weather icons, and error handling for invalid queries.</p>
-        <p><strong>Security Note:</strong> Currently, the OpenWeather API key is utilized directly in frontend JavaScript. Because browser-delivered code inherently exposes such keys, it is strictly recommended to apply HTTP referer (domain) restrictions in the API provider dashboard to prevent unauthorized quota consumption.</p>
-
-        <h3>Engineering Challenges</h3>
-        <ul class="modal-list">
-          <li>Managing asynchronous network responses gracefully, providing accurate user feedback during latency or 404 Not Found (invalid city) errors.</li>
-          <li>Handling edge cases where users deny browser Geolocation permissions.</li>
-        </ul>
-
-        <h3>Limitations & Future Improvements</h3>
-        <p>The application only surfaces current weather parameters provided by the API; it does not predict future severe weather events. Future iterations should proxy API requests through a backend serverless function to completely hide the API key, add hourly forecasting modules, and include request cancellation for rapidly overlapping searches.</p>
-      </div>
-
-      <div class="modal-footer">
-        <a href="https://github.com/balu-0920/WeatherNow" target="_blank" class="btn btn-primary">View GitHub Repo</a>
-        <a href="https://weather-now-three-dusky.vercel.app/" target="_blank" class="btn btn-secondary">Open Live Demo</a>
-        <button class="btn btn-secondary" onclick="closeModal('modal-weathernow')">Back to Projects</button>
-      </div>
-    </div>
+  <dialog id="modal-tradex" class="study" aria-labelledby="h-tradex">
+    <button type="button" class="chip close">Close</button>
+    <h2 id="h-tradex">TradeX, an online trading exchange simulator</h2>
+    <h3>Problem</h3>
+    <p>A trading system must organise volatile buy and sell orders and apply execution rules strictly. This educational simulator explores exchange architecture with a deterministic matching engine and live order states.</p>
+    <h3>Features</h3>
+    <ul>
+      <li>Market, limit, stop and stop-limit orders, with partial fills and cancellation.</li>
+      <li>Price-time priority matching, one book per company.</li>
+      <li>Pre-trade risk checks: order size and value limits, price bands, buying power and available shares.</li>
+      <li>Authentication, portfolio, profit and loss, and trade history.</li>
+    </ul>
+    <h3>Architecture</h3>
+    <p>An HTML and JavaScript dashboard talks to a Node.js and Express backend, which stores data in MongoDB and runs the C++ matcher as a separate process. Each side of a book is a <code>std::map</code> of price levels holding a <code>std::deque</code> of orders, so the best price is always first and ties fill in arrival order. Updates reach the browser through Socket.IO.</p>
+    <h3>Challenges</h3>
+    <ul>
+      <li>Keeping order sequence and state consistent during partial executions.</li>
+      <li>Allowing only one matcher pipeline to run at a time.</li>
+      <li>Separating matching logic from balances, storage and the interface.</li>
+    </ul>
+    <h3>Limitations and next steps</h3>
+    <p>It is an educational simulator, not production-grade financial software. Next: execution benchmarking, stronger failure recovery, security and audit logging, and richer order-book views.</p>
   </dialog>
 
-  <dialog id="modal-agri" class="case-study-modal">
-    <div class="modal-content">
-      <button class="close-modal" onclick="closeModal('modal-agri')">&times;</button>
-      <h2>Smart Agriculture Decision Support System</h2>
-      <p class="modal-subtitle">Machine learning prediction pipeline evaluating soil and weather for crop viability.</p>
-      
-      <div class="modal-body">
-        <h3>Problem Statement</h3>
-        <p>Crop selection heavily depends on granular environmental data, including soil nutrients (N, P, K), pH, humidity, and rainfall. Making agricultural decisions without evaluating these factors limits yield potential. This project provides an interface that applies machine learning to current metrics to recommend optimal crops.</p>
-        
-        <h3>Key Features</h3>
-        <ul class="modal-list">
-          <li><strong>Crop Recommendation:</strong> Leverages a trained classifier over 22 distinct crop categories.</li>
-          <li><strong>Weather Integration:</strong> Automatically retrieves live environmental context (temperature, humidity) via the OpenWeather API based on user location inputs.</li>
-          <li><strong>Explainability & Context:</strong> Utilizes SHAP to interpret model decisions alongside a LangGraph/RAG pipeline for domain-specific knowledge retrieval.</li>
-        </ul>
-
-        <h3>Technical Implementation & Evaluation</h3>
-        <p>The core pipeline cleans agricultural datasets and trains a classification model using Scikit-learn. The model achieved a reported <strong>99.55% test accuracy</strong> (438/440 correct predictions) and a 99.38% cross-validation accuracy on the training dataset. The saved model is served via a Flask backend that seamlessly integrates OpenWeather API payloads to fulfill prediction prerequisites dynamically.</p>
-
-        <h3>Engineering Challenges</h3>
-        <ul class="modal-list">
-          <li>Ensuring strict parity between training-stage data preprocessing and real-time inference inputs.</li>
-          <li>Handling external API failures gracefully to avoid breaking the inference pipeline.</li>
-        </ul>
-
-        <h3>Limitations & Future Improvements</h3>
-        <p>Dataset performance does not guarantee success across unrepresented geographic regions or anomalous growing seasons. The system should not replace local agronomist expertise. Future improvements will focus on validating the model on independent, region-specific datasets, providing predictive uncertainty scores, and expanding fallback handling for API timeouts.</p>
-      </div>
-
-      <div class="modal-footer">
-        <a href="https://github.com/balu-0920/Crop" target="_blank" class="btn btn-primary">View GitHub Repo</a>
-        <button class="btn btn-secondary" onclick="closeModal('modal-agri')">Back to Projects</button>
-      </div>
-    </div>
+  <dialog id="modal-crowd" class="study" aria-labelledby="h-crowd">
+    <button type="button" class="chip close">Close</button>
+    <h2 id="h-crowd">Real-time crowd management system</h2>
+    <h3>Problem</h3>
+    <p>Manual crowd monitoring is slow and inconsistent, and operators struggle to judge density across several feeds early enough to act.</p>
+    <h3>Features</h3>
+    <ul>
+      <li>Person detection with pretrained YOLOv8 and centroid-based tracking.</li>
+      <li>Grid-based density estimation with LOW, MEDIUM and HIGH levels and SMS alerts.</li>
+      <li>Live dashboard, historical trends and next-day forecasts with accuracy tracking.</li>
+      <li>Control room, security and public portals with JWT authentication.</li>
+    </ul>
+    <h3>Architecture</h3>
+    <p>OpenCV processes video frames and field images, with <em>frame skipping</em> to cut computation on constrained hardware. A Node.js and Express backend with MongoDB rolls detections up into hourly and daily statistics. Forecasting runs as a separate Python service.</p>
+    <h3>Challenges</h3>
+    <ul>
+      <li>Balancing the cost of continuous detection against temporal resolution.</li>
+      <li>Occlusion, changing light and tracking failures in very dense crowds.</li>
+    </ul>
+    <h3>Limitations and next steps</h3>
+    <p>Centroid tracking can drop or swap identities when people overlap or leave the frame. Next: stronger multi-object tracking such as DeepSORT, localised alerts and edge-device testing.</p>
   </dialog>
 
-  <dialog id="modal-attendance" class="case-study-modal">
-    <div class="modal-content">
-      <button class="close-modal" onclick="closeModal('modal-attendance')">&times;</button>
-      <h2>Attendance Tracking System</h2>
-      <p class="modal-subtitle">Client-side application for maintaining records and threshold monitoring.</p>
-      
-      <div class="modal-body">
-        <h3>Problem Statement</h3>
-        <p>Manually maintaining academic attendance complicates the ongoing calculation of subject-wise percentages, making it difficult for students to monitor if they are meeting strict 75% institutional attendance requirements.</p>
-        
-        <h3>Key Features</h3>
-        <ul class="modal-list">
-          <li><strong>Subject & Threshold Monitoring:</strong> Dynamically calculates attended vs. total classes to immediately flag subjects falling below a 75% threshold.</li>
-          <li><strong>Record Management:</strong> Features calendar-based history viewing, data import/export capabilities, and an undo function for recent actions.</li>
-          <li><strong>Browser Storage:</strong> Utilizes <code>localStorage</code> for lightweight, immediate persistence without requiring account creation.</li>
-        </ul>
-
-        <h3>Technical Architecture</h3>
-        <p>The application relies heavily on DOM manipulation and JavaScript-based state management. When an attendance event is marked, the core logic recalculates the fractional percentage and selectively updates the UI dashboard. Data is serialized into JSON and stored persistently via the browser's native <code>localStorage</code> API, enabling rapid session recovery.</p>
-
-        <h3>Engineering Challenges</h3>
-        <ul class="modal-list">
-          <li>Implementing a reliable undo stack without corrupting the overall attendance state.</li>
-          <li>Structuring the import/export JSON schema to ensure data integrity during backups and restorations.</li>
-        </ul>
-
-        <h3>Limitations & Future Improvements</h3>
-        <p>Because the app relies on <code>localStorage</code>, data is inextricably tied to the specific browser and device, risking permanent loss if browser cache is cleared. It is currently a single-user local tool. Future improvements include implementing an optional backend (Node.js/MongoDB) for cloud synchronization, user authentication, and generating exportable PDF attendance reports.</p>
-      </div>
-
-      <div class="modal-footer">
-        <a href="https://github.com/balu-0920/Attendance-Tracking-System" target="_blank" class="btn btn-primary">View GitHub Repo</a>
-        <a href="https://attendance-tracking-system-4ppl.onrender.com/" target="_blank" class="btn btn-secondary">Open Live Demo</a>
-        <button class="btn btn-secondary" onclick="closeModal('modal-attendance')">Back to Projects</button>
-      </div>
-    </div>
+  <dialog id="modal-agri" class="study" aria-labelledby="h-agri">
+    <button type="button" class="chip close">Close</button>
+    <h2 id="h-agri">Smart agriculture decision support system</h2>
+    <h3>Problem</h3>
+    <p>Crop choice depends on soil nutrients (N, P, K), pH, temperature, humidity and rainfall. Deciding without weighing them limits yield.</p>
+    <h3>Features</h3>
+    <ul>
+      <li>Ranked recommendations across 22 crops.</li>
+      <li>Live and forecast weather from OpenWeather, plus regional crop information.</li>
+      <li>SHAP explanations, retrieval over agricultural PDFs and a LangGraph agent.</li>
+      <li>Risk assessment, and yield and profit calculations once regional economic data is supplied.</li>
+    </ul>
+    <h3>Evaluation</h3>
+    <p>Random Forest, XGBoost and logistic regression were compared with stratified five-fold cross-validation. Random Forest scored <strong>99.38%</strong> in cross-validation and <strong>99.55%</strong> on the held-out test set (438 of 440). The model is served by Flask.</p>
+    <h3>Challenges</h3>
+    <ul>
+      <li>Keeping preprocessing identical between training and live inference.</li>
+      <li>Handling external API failures without breaking predictions.</li>
+    </ul>
+    <h3>Limitations and next steps</h3>
+    <p>The benchmark dataset is small and clean, so these scores are not real-farm accuracy, and the system does not replace local agronomists. Next: region-specific validation, uncertainty scores and better timeout handling.</p>
   </dialog>
 
+  <dialog id="modal-attendance" class="study" aria-labelledby="h-att">
+    <button type="button" class="chip close">Close</button>
+    <h2 id="h-att">Attendance tracking system</h2>
+    <h3>Problem</h3>
+    <p>Tracking attendance by hand makes it hard to know whether each subject still meets the 75% requirement.</p>
+    <h3>Features</h3>
+    <ul>
+      <li>Per-subject percentages with warnings below 75%.</li>
+      <li>Calendar history, import and export, and undo.</li>
+      <li>Saves in the browser, with no account needed.</li>
+    </ul>
+    <h3>Architecture</h3>
+    <p>Plain JavaScript manages state and updates the page. Data is stored as JSON in <code>localStorage</code>.</p>
+    <h3>Challenges</h3>
+    <ul>
+      <li>A reliable undo that does not corrupt attendance state.</li>
+      <li>An import and export format that keeps backups intact.</li>
+    </ul>
+    <h3>Limitations and next steps</h3>
+    <p>Data stays on one browser and is lost if storage is cleared. Next: optional Node.js and MongoDB sync, authentication and PDF reports.</p>
+  </dialog>
+
+  <dialog id="modal-weathernow" class="study" aria-labelledby="h-weather">
+    <button type="button" class="chip close">Close</button>
+    <h2 id="h-weather">WeatherNow</h2>
+    <h3>Problem</h3>
+    <p>Checking the weather often means wading through dense, ad-heavy sites. WeatherNow gives an immediate search.</p>
+    <h3>Features</h3>
+    <ul>
+      <li>Search by city or use browser location.</li>
+      <li>Temperature, feels-like, humidity, wind, pressure, visibility, high and low, sunrise and sunset.</li>
+      <li>Celsius and Fahrenheit toggle, and five recent searches.</li>
+    </ul>
+    <h3>Architecture and security</h3>
+    <p>HTML, CSS and plain JavaScript call the OpenWeather API with <code>fetch()</code>, with loading and error states. The API key is currently in frontend code, so it should be restricted by domain in the provider dashboard.</p>
+    <h3>Challenges</h3>
+    <ul>
+      <li>Clear feedback during slow responses or invalid city names.</li>
+      <li>Handling denied location permission.</li>
+    </ul>
+    <h3>Limitations and next steps</h3>
+    <p>It shows current conditions only. Next: a serverless proxy to hide the key, hourly forecasts and cancelling overlapping requests.</p>
+  </dialog>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
